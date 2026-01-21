@@ -1,16 +1,17 @@
-# React + Vite
+# 💰 Personal Expense Tracker
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A modern, responsive React application to track income and expenses. It persists data to Local Storage, ensuring your records are saved even after refreshing the page.
 
-Currently, two official plugins are available:
+**[🔴 Live Demo](https://srzaidi.github.io/Expense_Tracker/)**
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## 🚀 Features
+- **Add Transactions:** Log your income and expenses easily.
+- **Delete Support:** Remove erroneous entries.
+- **Persistent Storage:** Uses `localStorage` to save data.
+- **Real-time Math:** Automatically calculates total balance, income, and expense.
+- **Responsive Design:** Glassmorphism UI that works on Mobile and Desktop.
 
-## React Compiler
-
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
-
-## Expanding the ESLint configuration
-
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## 🛠️ Tech Stack
+- **Framework:** React.js (Vite)
+- **Styling:** CSS3 (Flexbox, CSS Variables)
+- **State Management:** React Hooks (`useState`, `useEffect`)
